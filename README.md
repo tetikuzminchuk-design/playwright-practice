@@ -4,6 +4,7 @@ My first automated tests with TypeScript and Playwright.
 
 ## What is tested
 - `tests/limit.spec.ts`: a training model of a monthly transfer limit (boundary values, zero and negative amounts). It is not real bank code.
+- `tests/login.spec.ts`: UI login tests on the ParaBank demo site (correct and wrong password). Each test creates its own fake user.
 - `tests/example.spec.ts`: the Playwright starter example.
 
 ## How to run
@@ -17,7 +18,7 @@ npx playwright test
 Tests run in GitHub Actions on Chromium, Firefox and WebKit.
 
 ## Not covered yet
-- UI tests for a demo bank app
+- More login cases: empty fields, unknown username
 - Two transfers at the same time
 - Cancelled transfers and the start of a new month
 
